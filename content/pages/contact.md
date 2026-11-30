@@ -3,7 +3,7 @@
 ## Editorial enquiries
 
 For questions about the journal, published volumes, or corrections to a published
-paper, contact the editors at [rljadmins@gmail.com](mailto:rljadmins@gmail.com).
+paper, contact the editors at [contact@rlj.org](mailto:contact@rlj.org).
 
 ## Submissions and peer review
 
@@ -15,4 +15,4 @@ how the review process works.
 ## Website
 
 To report a broken link, a missing PDF, or an error in paper metadata on this site,
-contact [rljadmins@gmail.com](mailto:rljadmins@gmail.com).
+contact [contact@rlj.org](mailto:contact@rlj.org).
