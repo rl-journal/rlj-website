@@ -22,6 +22,7 @@ learning community. For example, research on topics including, but not limited t
 
 - **RL algorithms** (e.g., new algorithms for existing settings and new settings,
   including agentic systems)
+- **RL for LLMs** (e.g., algorithms designed for problems at the scale of LLMs)
 - **Hierarchical RL** (e.g., skill discovery, hierarchical representations and
   abstractions)
 - **Exploration** (e.g., intrinsic motivation, curiosity-driven learning,
