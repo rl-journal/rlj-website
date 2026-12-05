@@ -53,11 +53,11 @@ general:
 > time on a paper destined for rejection, and it shields reviewers from evaluating work
 > that is not yet ready for review."
 
-An initial desk rejection by the Editors in Chief is one exception to the requirement
+An initial desk rejection by the Editors-in-Chief is one exception to the requirement
 that desk rejection notes include examples of specific issues in a submitted paper. Due
 to the large volume of submissions, we are unable to provide mentoring and guidance to
-all authors on the proper writing of RL papers. As a result, when multiple Editors in
-Chief review an initial submission and agree, the paper may be desk rejected with a
+all authors on the proper writing of RL papers. As a result, when multiple
+Editors-in-Chief review an initial submission and agree, the paper may be desk rejected with a
 standard response that points to common errors without identifying the specific ones
 present in a given submission.
 

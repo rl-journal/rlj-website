@@ -9,6 +9,8 @@ RLJ accepts submissions through
 published four times a year. Papers intended for presentation at RLC must be accepted
 by that year's RLC deadline.
 
+**Submissions are paused for the winter holidays during December 2026 and reopen on January 1, 2027.**
+
 A submission is a single [anonymized](#review-process) PDF typeset with the RLJ style
 files. See the [Authors Guide](/authors-guide) for how to prepare one. Once your paper
 is under review, do not upload a new PDF or change the supplementary material without
